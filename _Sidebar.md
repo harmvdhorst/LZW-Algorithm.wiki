@@ -1,7 +1,7 @@
-**1. Inhoudsopgave**
-**2. Onderzoek**
-**3. Challenge**
-**4. Implementatie**
-**5. Reflectie**
-**6. Conclusie**
-**7. Bronvermelding**
+**1. Inhoudsopgave** <br/>
+**2. Onderzoek** <br/>
+**3. Challenge** <br/>
+**4. Implementatie** <br/>
+**5. Reflectie** <br/>
+**6. Conclusie** <br/>
+**7. Bronvermelding** <br/>
