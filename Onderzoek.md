@@ -1,3 +1,6 @@
+# Clojure
+Clojure is een functionele progameer taal die gebaseerd is op Lisp. De taal draaid op de Java Virtual Machine (JVM) en heeft hierdoor ook de mogelijkheid om java classes/methodes te importen en te gebruiken. Echter is de syntax heel anders.
+
 ## First-class Functions
 Bij clojure houd dit in dat functies voor zo goed als alles gebruikt kunnnen worden. Zo kan een functie in een variable worden opgeslagen, doorgegeven worden doormiddel van paramaters of als return value dienen. Dit is iets wat heel typerend is voor een functionele progameertaal. Een voorbeeld van een andere taal die dit kan is Javascript.
 
