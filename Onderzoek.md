@@ -17,6 +17,16 @@ Clojure maakt gebruik van iets dat heet recursive looping. Dit is een oplissing 
     (println i)
     (recur (inc i))))
 ```
+Wat dit doet is 5 keer loopen en de huidige waarde van `i` printen.
+De result wordt:
+```
+1
+2
+3
+4
+5
+```
+
 `i` is in dit geval de waarde die aangepast wordt. De recur functie past i aan.
 Echter kunnen er ook meerdere variabelen opgeslagen worden en in de loop die allemaal aangepast kunnen worden door het gebruik van recur.
 
