@@ -1,5 +1,17 @@
-Recursive looping
+## First-class Functions
 
-Immutable
+## Immutable
+In clojure zijn variablen standaard immutable. Als er een variabele wordt aangemaakt met `def` of `let` is het de bedoeling dat de waarde hiervan niet meer aangepast wordt. Hierdoor is de code safe maar moet er wel anders gecodeerd worden dan bijvoorbeeld java.
+Clojure heeft een aantal ingebouwde immutable datastructuren zoals `vectors`,`lists`,`maps `en nog wat andere.
 
-First-class Functions
+## Recursive looping
+
+Clojure maakt gebruik van iets dat heet recursive looping. Dit is een oplissing om een loop te kunnen maken waarbij de state aanpast. Doordat de variabelen in clojure immutable zijn moet er gebruikt gemaakt worden van de `recur` keyword. Hiermee kan de loop opnieuw gestart worden met de nieuwe waarde van de variable. 
+```clojure
+(loop [i 0]
+  (when (< i 5)
+    (println i)
+    (recur (inc i))))
+```
+`i` is in dit geval de waarde die aangepast wordt. De recur functie past i aan.
+Echter kunnen er ook meerdere variabelen opgeslagen worden en in de loop die allemaal aangepast kunnen worden door het gebruik van recur.
