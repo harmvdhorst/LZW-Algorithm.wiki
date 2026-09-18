@@ -1,4 +1,5 @@
 ## First-class Functions
+Bij clojure houd dit in dat functies voor zo goed als alles gebruikt kunnnen worden. Zo kan een functie in een variable worden opgeslagen, doorgegeven worden doormiddel van paramaters of als return value dienen. Dit is iets wat heel typerend is voor een functionele progameertaal. Een voorbeeld van een andere taal die dit kan is Javascript.
 
 ## Immutable
 In clojure zijn variablen standaard immutable. Als er een variabele wordt aangemaakt met `def` of `let` is het de bedoeling dat de waarde hiervan niet meer aangepast wordt. Hierdoor is de code safe maar moet er wel anders gecodeerd worden dan bijvoorbeeld java.
@@ -15,3 +16,5 @@ Clojure maakt gebruik van iets dat heet recursive looping. Dit is een oplissing 
 ```
 `i` is in dit geval de waarde die aangepast wordt. De recur functie past i aan.
 Echter kunnen er ook meerdere variabelen opgeslagen worden en in de loop die allemaal aangepast kunnen worden door het gebruik van recur.
+
+Het speciale aan deze oplossing is, is dat deze methode tail optimisation heeft waardoor er dus minder kans is op een `stackoverflow` error.
