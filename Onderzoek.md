@@ -2,7 +2,7 @@
 
 ## Immutable
 In clojure zijn variablen standaard immutable. Als er een variabele wordt aangemaakt met `def` of `let` is het de bedoeling dat de waarde hiervan niet meer aangepast wordt. Hierdoor is de code safe maar moet er wel anders gecodeerd worden dan bijvoorbeeld java.
-Clojure heeft een aantal ingebouwde immutable datastructuren zoals `vectors`,`lists`,`maps `en nog wat andere.
+Clojure heeft een aantal ingebouwde immutable datastructuren zoals `vectors`,`lists`,`maps` en nog wat andere.
 
 ## Recursive looping
 
