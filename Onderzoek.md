@@ -27,7 +27,7 @@ De result wordt:
 5
 ```
 
-`i` is in dit geval de waarde die aangepast wordt. De recur functie past i aan.
+`i` is in dit geval de waarde die aangepast wordt. De recur functie past `i` aan.
 Echter kunnen er ook meerdere variabelen opgeslagen worden en in de loop die allemaal aangepast kunnen worden door het gebruik van recur.
 
 Het speciale aan deze oplossing is, is dat deze methode tail optimisation heeft waardoor er dus minder kans is op een `stackoverflow` error.
