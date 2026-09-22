@@ -1,4 +1,4 @@
-# **1. Inhoudsopgave** <br/>
+# **1. [Inhoudsopgave](https://github.com/harmvdhorst/LZW-Algorithm/wiki)** <br/>
 # **2. [Inleiding](https://github.com/harmvdhorst/LZW-Algorithm/wiki/Inleiding)** <br/>
 # **3. [Onderzoek](https://github.com/harmvdhorst/LZW-Algorithm/wiki/Onderzoek)** <br/>
 # **4. [Challenge](https://github.com/harmvdhorst/LZW-Algorithm/wiki/Challenge)** <br/>
