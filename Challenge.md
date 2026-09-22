@@ -1,3 +1,5 @@
+## De gekozen challenge
 De challenge waarvoor ik gekozen heb is het LZW Compression algoritme. Ik heb deze gekozen omdat ik denk dat dit een leuke uitdaging kan zijn. Wat mij vooraal intereseerde aan dit algoritme is hoe het gebrukkt wordt bij de wel bekende GIF files. Hier is LZW namelijk de standaard van. De reden dat ik voor een compressie algoritme heb gekozen is dat ik altijd al wou weten hoe zoiets in gang ging. Toen ik dit algoritme zag staan bij de suggesties op de opdracht pagina had ik meteen besloten,
 
+## De Uitdaging
 Ik denk dat dit nog wel een uitdaging gaat worden. Na verschillende videos te hebben gezien is compressie niet de meest makkelijke beginsopdracht. Ook gaat de nieuwe programeertaal clojure voor mij een uitdaging worden. Dit is omdat, naast javascript, ik eigenlijk geen functionele talen heb gebruikt. Hierdoor zal het even wennen worden. Echter denk ik dat dit helemaal goed gaat komen.
