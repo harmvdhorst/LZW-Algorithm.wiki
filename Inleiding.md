@@ -1,1 +1,5 @@
-todo
+In deze repository bevind zich mijn uitwerking van de Paradigma Opdracht. Het doel van de opdracht is dat wij als studenten ons bekender maken in de wereld van functioneel programeren. Dit doen we door een zelfgekozen uitdaging te implementeren in een zelfgekozen functionele programeertaal.
+
+De Taal die ik gekozen heb ik Clojure. De reden voor deze keuze is dat ik iets anders wou doen dan de rest van de klas. Toen de opdracht werdt uitgelegd merkte ik al snel dat veel studenten neigden naar de taal Elixir omdat deze er redelijk simpel uitzag. Echter was ik wel geinteresserd in Clojure omdat deze net als mijn favorite programeertaal de JVM gebruikt om te werken.
+
+In deze repository laat ik zien wat mijn onderzoek is geweest, wat ik heb gemaakt en wat ik heb geleerd tijdens het maken van deze opdracht.
