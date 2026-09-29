@@ -1,9 +1,12 @@
-https://clojure.org/about/functional_programming
-https://youtu.be/QxZS0T_b4ow
-https://youtu.be/1KzUikIae6k
-https://youtu.be/KJBZyPPTwo0
-https://chatgpt.com/share/6ab6c47c-3b30-83ed-8ff6-4a41c5dfe086
-https://chatgpt.com/share/6abbc311-0f7c-83eb-aafc-f583f2df09f5
-https://chatgpt.com/share/6abbc383-e460-83eb-b0e1-86d5c3ad796e
-https://clojuredocs.org/
-https://www.linkedin.com/pulse/object-oriented-vs-functional-programming-reasonable-rational-jacob-gygac/
+https://clojure.org/about/functional_programming <br/>
+https://youtu.be/QxZS0T_b4ow <br/>
+https://youtu.be/1KzUikIae6k <br/>
+https://youtu.be/KJBZyPPTwo0 <br/>
+https://chatgpt.com/share/6ab6c47c-3b30-83ed-8ff6-4a41c5dfe086 <br/>
+https://chatgpt.com/share/6abbc311-0f7c-83eb-aafc-f583f2df09f5 <br/>
+https://chatgpt.com/share/6abbc383-e460-83eb-b0e1-86d5c3ad796e <br/>
+https://clojuredocs.org/ <br/>
+https://www.linkedin.com/pulse/object-oriented-vs-functional-programming-reasonable-rational-jacob-gygac/ <br/>
+https://clojure.org/guides/higher_order_functions <br/>
+https://clojure-goes-fast.com/blog/clojures-deadly-sin/ <br/>
+https://clojure.stream/docs/reference/clojure/1.12/clojure.core.match/match/ <br/>
